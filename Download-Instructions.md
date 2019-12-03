@@ -1,5 +1,4 @@
 [&darr; For using StudentGrouper](#for-using-studentgrouper)
-
 [&darr; For editing/developing StudentGrouper](#for-editingdeveloping-studentgrouper)
 
 ### For using StudentGrouper
