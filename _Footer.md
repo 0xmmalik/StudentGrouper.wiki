@@ -1,2 +1,2 @@
-StudentGrouper -- licensed under MIT license
+StudentGrouper -- licensed under MIT license  
 by Manav Malik
