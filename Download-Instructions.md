@@ -1,5 +1,4 @@
-[&darr; For using StudentGrouper](#for-using-studentgrouper)
-[&darr; For editing/developing StudentGrouper](#for-editingdeveloping-studentgrouper)
+[&darr; For using StudentGrouper](#for-using-studentgrouper) | [&darr; For editing/developing StudentGrouper](#for-editingdeveloping-studentgrouper)
 
 ### For using StudentGrouper
 1. Go to the "code" tab and click "releases" (or just click [here](https://github.com/0xmmalik/StudentGrouper/releases)).
